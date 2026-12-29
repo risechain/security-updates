@@ -1,16 +1,16 @@
 # RISE security incident: December 2026
 
-**Last updated:** 28 December 2026, 14:00 UTC
+**Last updated:** 29 December 2026, 04:17 UTC
 
-No user funds were lost. Trading and deposits are open. Withdrawals are paused and scheduled to resume at 05:00 UTC on 29 December, pending final checks.
+No user funds were lost. Trading, deposits and withdrawals are open. Withdrawals have a temporary platform-wide limit of $600k per day.
 
 ## Current status
 
 | Service | Status |
 | --- | --- |
-| Trading | Live. It will pause for about 30 minutes of maintenance from 03:00 UTC on 29 December, including the API. |
+| Trading | Live |
 | Deposits | Open |
-| Withdrawals | Paused. Scheduled to resume at 05:00 UTC on 29 December, pending final checks. |
+| Withdrawals | Open, with a temporary platform-wide limit of $600k per day |
 
 If your deposit hasn't been credited, please open a support ticket on Discord or at [rise.trade](https://rise.trade).
 
@@ -19,6 +19,18 @@ If your deposit hasn't been credited, please open a support ticket on Discord or
 ## Updates
 
 Newest first.
+
+### Withdrawals have resumed
+
+*29 December 2026, 04:17 UTC*
+
+Withdrawals on RISEx have resumed, we're back to business as usual.
+
+Out of an abundance of caution, we have temporarily reduced our typical daily withdrawal limits by 50% to $600k per day. No user funds have been lost. 
+
+Thank you, everyone, for your patience.
+
+---
 
 ### Security update
 
